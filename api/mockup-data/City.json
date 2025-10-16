@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "guid": "e9c9102a-9cba-4ee3-8c1a-2a2b2edceb1f",
+    "name": "Trogir"
+  },
+  {
+    "id": 2,
+    "guid": "a682f962-c1fd-4945-8e96-d3a6ca4becf6",
+    "name": "Osijek"
+  },
+  {
+    "id": 3,
+    "guid": "276205c3-cdc4-47a0-8906-c1015e0be6a4",
+    "name": "Rijeka"
+  },
+  {
+    "id": 4,
+    "guid": "2fafc12c-4187-4e79-8610-8a8072c5ea96",
+    "name": "Vrbovsko"
+  },
+  {
+    "id": 5,
+    "guid": "fc6614ce-b53c-4477-9755-efc6a0cc33b2",
+    "name": "Obrovac"
+  },
+  {
+    "id": 6,
+    "guid": "bb81bb8a-90b2-4f7f-aca5-8740340c9565",
+    "name": "Supetar"
+  },
+  {
+    "id": 7,
+    "guid": "58d242f0-3423-4c23-9089-fe5741046a7c",
+    "name": "Ogulin"
+  },
+  {
+    "id": 8,
+    "guid": "8ce1cfcc-ec85-438b-9eab-4c228c058902",
+    "name": "Skradin"
+  },
+  {
+    "id": 9,
+    "guid": "4d282df0-8a20-4ae8-a70b-b4b5b73e0d7a",
+    "name": "Bakar"
+  },
+  {
+    "id": 10,
+    "guid": "7dcbf95f-7bd2-448c-a3bb-0e3629903594",
+    "name": "Skradin"
+  },
+  {
+    "id": 11,
+    "guid": "60346abc-c0e2-4e93-a973-302e4c9b8ee9",
+    "name": "Novi Marof"
+  },
+  {
+    "id": 12,
+    "guid": "d78d4373-f9b2-4440-9954-a24221bad574",
+    "name": "Vukovar"
+  },
+  {
+    "id": 13,
+    "guid": "5fb83af4-fe14-467b-a260-70ac2f1a97a2",
+    "name": "Klanjec"
+  },
+  {
+    "id": 14,
+    "guid": "0f643d4a-5c3b-4b99-8c26-ec08d420c457",
+    "name": "Senj"
+  },
+  {
+    "id": 15,
+    "guid": "ee5c8d4c-9cac-4e0e-9558-52f4bfad03b1",
+    "name": "Trilj"
+  },
+  {
+    "id": 16,
+    "guid": "7991101a-77fb-4713-b9c7-22dca4dcba2c",
+    "name": "Čabar"
+  },
+  {
+    "id": 17,
+    "guid": "2ad3f737-d3fc-47b4-a271-9f8d931bf781",
+    "name": "Pakrac"
+  },
+  {
+    "id": 18,
+    "guid": "35cdbadd-19bd-4222-a8a0-2dfa5bd20d15",
+    "name": "Hvar"
+  },
+  {
+    "id": 19,
+    "guid": "092d8fa2-0a15-43de-bd31-36c173dc5a99",
+    "name": "Lipik"
+  },
+  {
+    "id": 20,
+    "guid": "79e8c4fa-3698-4c63-a3a3-eb0359b526b2",
+    "name": "Novi Marof"
+  },
+  {
+    "id": 21,
+    "guid": "4dc034fb-4124-4d8b-b4dd-c16bc8d0e69b",
+    "name": "Korčula"
+  },
+  {
+    "id": 22,
+    "guid": "df7befd2-bb92-4999-9189-b08887b72d2d",
+    "name": "Požega"
+  },
+  {
+    "id": 23,
+    "guid": "bc1b5c2b-6364-4566-b4d9-59cd61bb23fb",
+    "name": "Zabok"
+  },
+  {
+    "id": 24,
+    "guid": "86a97327-3e53-48ff-ba06-95ccb3f236a3",
+    "name": "Slavonski Brod"
+  },
+  {
+    "id": 25,
+    "guid": "ea030ae8-bc7e-4aec-b538-c72b8173262e",
+    "name": "Mursko Središce"
+  },
+  {
+    "id": 26,
+    "guid": "0b477ecf-f445-47d2-8f9f-a2e4f61f13bd",
+    "name": "Našice"
+  },
+  {
+    "id": 27,
+    "guid": "df7afa75-997e-4ae1-ad6c-a32d3ec623ce",
+    "name": "Pula"
+  },
+  {
+    "id": 28,
+    "guid": "28e1c93c-383f-402e-8aab-a01ce4b22d79",
+    "name": "Zaprešic"
+  },
+  {
+    "id": 29,
+    "guid": "9d45f4c4-dcf3-4964-a915-53e7e424e359",
+    "name": "Gospić"
+  },
+  {
+    "id": 30,
+    "guid": "e712da9c-2763-48ae-9d57-6e0f0b340b87",
+    "name": "Đakovo"
+  },
+  {
+    "id": 31,
+    "guid": "72ae1278-d455-4259-b024-aa75f88bd55f",
+    "name": "Otočac"
+  },
+  {
+    "id": 32,
+    "guid": "78a99306-8597-4103-9b41-f5a85bde92a1",
+    "name": "Županja"
+  },
+  {
+    "id": 33,
+    "guid": "5eabf10f-2a92-419f-85de-02f3e2bfc4f0",
+    "name": "Otočac"
+  },
+  {
+    "id": 34,
+    "guid": "f7070859-c560-4892-a2ac-58c19af2204f",
+    "name": "Dubrovnik"
+  },
+  {
+    "id": 35,
+    "guid": "36c290e9-7f46-40c4-ae50-f424c6a25c2d",
+    "name": "Metković"
+  },
+  {
+    "id": 36,
+    "guid": "d0ea9541-41a5-4a98-9589-b9d73e7a22fe",
+    "name": "Krapina"
+  },
+  {
+    "id": 37,
+    "guid": "1e1471cf-a7fe-4cf5-b5e8-36cf89311f2f",
+    "name": "Jastrebarsko"
+  },
+  {
+    "id": 38,
+    "guid": "35e0a2f6-a97f-415e-8012-1862e95b43d7",
+    "name": "Poreč"
+  },
+  {
+    "id": 39,
+    "guid": "08127adb-8655-430e-9e41-56e7ec34771d",
+    "name": "Buzet"
+  },
+  {
+    "id": 40,
+    "guid": "7fb2d7c8-e737-49e7-8522-0d8e8c6d3f45",
+    "name": "Zabok"
+  },
+  {
+    "id": 41,
+    "guid": "c618462d-1ad9-4d21-9e50-608b967a8e8c",
+    "name": "Orahovica"
+  },
+  {
+    "id": 42,
+    "guid": "804e45c8-dabf-4924-aead-053b406dc3c7",
+    "name": "Ploče"
+  },
+  {
+    "id": 43,
+    "guid": "07a82366-ff5d-4d32-a4c9-608fb9296c08",
+    "name": "Kraljevica"
+  },
+  {
+    "id": 44,
+    "guid": "8c481d9e-52eb-407e-adff-0ee2ce536878",
+    "name": "Šibenik"
+  },
+  {
+    "id": 45,
+    "guid": "398073b4-8a8c-40ba-aa08-947f062c4459",
+    "name": "Valpovo"
+  },
+  {
+    "id": 46,
+    "guid": "c10b64fe-dbea-4e1e-b8a0-3090ad86f211",
+    "name": "Đakovo"
+  },
+  {
+    "id": 47,
+    "guid": "a8a34a31-3ca6-4420-88fa-db631a972316",
+    "name": "Rovinj"
+  },
+  {
+    "id": 48,
+    "guid": "c1cc2502-ad4e-4f2e-80b5-ce07c659ba76",
+    "name": "Pakrac"
+  },
+  {
+    "id": 49,
+    "guid": "1f7b7759-eb74-4a4a-91ac-879b212f66e5",
+    "name": "Vrbovsko"
+  },
+  {
+    "id": 50,
+    "guid": "4230f8b7-eabc-4c6d-bc19-2f8714f2fe2f",
+    "name": "Korčula"
+  },
+  {
+    "id": 51,
+    "guid": "f6838de2-2e4c-46e9-ab1c-ca071cfa913f",
+    "name": "Donja Stubica"
+  },
+  {
+    "id": 52,
+    "guid": "244c3357-21ad-4036-907b-db26e4ed765a",
+    "name": "Oroslavje"
+  },
+  {
+    "id": 53,
+    "guid": "dd36e872-2141-4452-a365-c938a228b3c5",
+    "name": "Popovača"
+  },
+  {
+    "id": 54,
+    "guid": "5a7c5642-5d28-4529-86b3-f9b6f5954ed1",
+    "name": "Umag"
+  },
+  {
+    "id": 55,
+    "guid": "ba28ff6e-c7e8-44cd-925e-b6a88591985f",
+    "name": "Rovinj"
+  },
+  {
+    "id": 56,
+    "guid": "0b2dc489-fcd4-4763-83b3-b9427133864d",
+    "name": "Sveta Nedelja"
+  },
+  {
+    "id": 57,
+    "guid": "a8a110a8-102b-4145-8e5c-b7def32aff49",
+    "name": "Opuzen"
+  },
+  {
+    "id": 58,
+    "guid": "012637e7-4c0c-4de2-b74e-f8cf569c3173",
+    "name": "Glina"
+  },
+  {
+    "id": 59,
+    "guid": "88e5fb81-009c-4fa8-bd94-454f031e5ae7",
+    "name": "Beli Manastir"
+  },
+  {
+    "id": 60,
+    "guid": "331d9eb2-f488-4123-9605-4cb1741a7d2c",
+    "name": "Makarska"
+  },
+  {
+    "id": 61,
+    "guid": "95682920-40b5-4545-a3ca-9817dbb37bbe",
+    "name": "Donji Miholjac"
+  },
+  {
+    "id": 62,
+    "guid": "c139930a-8354-430f-a3b5-dd9468209ff1",
+    "name": "Rijeka"
+  },
+  {
+    "id": 63,
+    "guid": "9af6dbb5-111e-4095-9e69-766d1abacfbc",
+    "name": "Županja"
+  },
+  {
+    "id": 64,
+    "guid": "33616657-f1c9-44d1-8525-5756feb6d060",
+    "name": "Samobor"
+  },
+  {
+    "id": 65,
+    "guid": "e18c3db0-d500-4310-af30-82ff6f674d20",
+    "name": "Sveta Nedelja"
+  },
+  {
+    "id": 66,
+    "guid": "ccd557a8-8183-4336-96df-95da4fa91068",
+    "name": "Ogulin"
+  },
+  {
+    "id": 67,
+    "guid": "0983f2fb-4d28-41d6-b011-2424e88e5dd0",
+    "name": "Metković"
+  },
+  {
+    "id": 68,
+    "guid": "e911c6d1-f2b7-4b54-a4b6-353222aca5a2",
+    "name": "Samobor"
+  },
+  {
+    "id": 69,
+    "guid": "e50c2091-d77c-44f7-818c-d766c00333fe",
+    "name": "Čabar"
+  },
+  {
+    "id": 70,
+    "guid": "6d697f2d-cb60-4e7e-904c-117767ab21f5",
+    "name": "Đurđevac"
+  },
+  {
+    "id": 71,
+    "guid": "2285e15c-9c7f-44c3-9084-31d5756e0875",
+    "name": "Pleternica"
+  },
+  {
+    "id": 72,
+    "guid": "79e4c3ae-9c25-49d4-a195-9247c76d9b9f",
+    "name": "Trogir"
+  },
+  {
+    "id": 73,
+    "guid": "325bc6ae-5606-4176-9bd4-10150da05807",
+    "name": "Obrovac"
+  },
+  {
+    "id": 74,
+    "guid": "bc34faed-1d2a-4e8b-984b-c1fa9b55876a",
+    "name": "Varaždinske Toplice"
+  },
+  {
+    "id": 75,
+    "guid": "0e41c449-89b6-41db-ad20-0235af917656",
+    "name": "Ivanec"
+  },
+  {
+    "id": 76,
+    "guid": "fbf04d37-1a16-476c-b2f7-95e1a741840a",
+    "name": "Vukovar"
+  },
+  {
+    "id": 77,
+    "guid": "bfa4f2bb-0749-4f9d-bc1e-f101bbe2cc5b",
+    "name": "Rovinj"
+  },
+  {
+    "id": 78,
+    "guid": "7975f286-7838-49f7-927e-d18f5f9ef1e8",
+    "name": "Krk"
+  },
+  {
+    "id": 79,
+    "guid": "5f5749ea-b22c-4af1-8330-a3003162b897",
+    "name": "Bakar"
+  },
+  {
+    "id": 80,
+    "guid": "b9e11aeb-f90a-4a53-b11b-f32f863f6035",
+    "name": "Ploče"
+  },
+  {
+    "id": 81,
+    "guid": "68a98a29-7ee6-421a-87d1-7ee49a21deac",
+    "name": "Vrbovsko"
+  },
+  {
+    "id": 82,
+    "guid": "18fb7027-cd37-4ab7-bd47-d84d4e826d54",
+    "name": "Osijek"
+  },
+  {
+    "id": 83,
+    "guid": "7ad41219-07e6-4fb6-b44e-57819f17e4b7",
+    "name": "Pleternica"
+  },
+  {
+    "id": 84,
+    "guid": "c30762b9-24d7-4310-ac84-7b5891061379",
+    "name": "Drniš"
+  },
+  {
+    "id": 85,
+    "guid": "a376998f-cd6a-498d-b12f-dd4add596167",
+    "name": "Vodice"
+  },
+  {
+    "id": 86,
+    "guid": "dd02a706-0874-45aa-82c2-e8aaa0eae9ea",
+    "name": "Krapina"
+  },
+  {
+    "id": 87,
+    "guid": "2ec8c346-f60e-4ded-b9ed-aac84f3d5688",
+    "name": "Lipik"
+  },
+  {
+    "id": 88,
+    "guid": "9aab0c53-126e-4ac1-ac52-10b3d2bc98a6",
+    "name": "Ogulin"
+  },
+  {
+    "id": 89,
+    "guid": "1e7a94fa-3a4d-4659-8784-a7411be39240",
+    "name": "Bakar"
+  },
+  {
+    "id": 90,
+    "guid": "d390b40b-e3eb-488b-93e2-e7463f7fc2c8",
+    "name": "Stari Grad"
+  },
+  {
+    "id": 91,
+    "guid": "eb32304a-235c-48e8-bcf5-736a80e29072",
+    "name": "Vis"
+  },
+  {
+    "id": 92,
+    "guid": "70149f46-08a4-4e67-ab7a-3b518ba58d21",
+    "name": "Zaprešic"
+  },
+  {
+    "id": 93,
+    "guid": "ee496359-396f-47b6-b1fc-1de267561067",
+    "name": "Ilok"
+  },
+  {
+    "id": 94,
+    "guid": "3a7bb766-3d82-47ed-aaf6-3792ad75bdc5",
+    "name": "Labin"
+  },
+  {
+    "id": 95,
+    "guid": "ce430660-dbaf-4ffa-b706-38f058fd9a78",
+    "name": "Dubrovnik"
+  },
+  {
+    "id": 96,
+    "guid": "a2770fe9-0d64-4b67-9a09-27e43b63df7e",
+    "name": "Senj"
+  },
+  {
+    "id": 97,
+    "guid": "ab1ed75d-77b2-445e-9aea-526c7002a831",
+    "name": "Pakrac"
+  },
+  {
+    "id": 98,
+    "guid": "2439a31e-220f-4edd-a28b-1f8db59620d8",
+    "name": "Pazin"
+  },
+  {
+    "id": 99,
+    "guid": "59e94af7-6c6d-4725-9ecb-fa270389f5d3",
+    "name": "Benkovac"
+  },
+  {
+    "id": 100,
+    "guid": "e4bf7ea8-cedf-4f01-83f8-4e576dfe81e1",
+    "name": "Komiža"
+  }
+]

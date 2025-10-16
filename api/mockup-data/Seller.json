@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "guid": "7caf8789-4fce-467b-9887-de9abc96053e",
+    "name": "Raquel",
+    "surname": "Hagenes",
+    "permanentEmployee": true
+  },
+  {
+    "id": 2,
+    "guid": "78eb376f-41d9-4acd-a822-5b154d336cbf",
+    "name": "Rudy",
+    "surname": "Gutmann",
+    "permanentEmployee": true
+  },
+  {
+    "id": 3,
+    "guid": "66dac10a-ca49-4a30-9977-93e3f9d41c03",
+    "name": "Prudence",
+    "surname": "Dare",
+    "permanentEmployee": true
+  },
+  {
+    "id": 4,
+    "guid": "c3cab0d4-b4b7-4d9e-9fee-c9a9e822c11a",
+    "name": "Sophie",
+    "surname": "Hagenes",
+    "permanentEmployee": true
+  }
+]

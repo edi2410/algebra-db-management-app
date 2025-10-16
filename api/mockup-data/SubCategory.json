@@ -1,0 +1,446 @@
+[
+  {
+    "id": 1,
+    "guid": "8ffd5ff3-216f-4e68-acb0-bd4f765c0f6c",
+    "categoryId": 1,
+    "name": "Bacon"
+  },
+  {
+    "id": 2,
+    "guid": "61d57783-0add-4e33-96c2-ace254393a32",
+    "categoryId": 1,
+    "name": "Fish"
+  },
+  {
+    "id": 3,
+    "guid": "08b391a8-28e9-432a-9fa8-6168799a6776",
+    "categoryId": 1,
+    "name": "Shirt"
+  },
+  {
+    "id": 4,
+    "guid": "12f780e6-8ae4-4b20-a582-b943987eec9e",
+    "categoryId": 1,
+    "name": "Soap"
+  },
+  {
+    "id": 5,
+    "guid": "818ca4bc-4624-4c91-ad11-2e3bced02525",
+    "categoryId": 1,
+    "name": "Sausages"
+  },
+  {
+    "id": 6,
+    "guid": "34610ead-19b0-4108-9181-dd0d80bef197",
+    "categoryId": 2,
+    "name": "Chicken"
+  },
+  {
+    "id": 7,
+    "guid": "3e9748e3-756d-4b6d-8560-da9c3a14d7d7",
+    "categoryId": 2,
+    "name": "Cheese"
+  },
+  {
+    "id": 8,
+    "guid": "24ea7ace-fa86-42d6-a808-3f9c605d75c4",
+    "categoryId": 2,
+    "name": "Mouse"
+  },
+  {
+    "id": 9,
+    "guid": "8d828137-86e5-48f5-b221-7cef958ea6a4",
+    "categoryId": 2,
+    "name": "Chair"
+  },
+  {
+    "id": 10,
+    "guid": "33c02df8-428a-4c4d-bc4c-acf2b1b51cb0",
+    "categoryId": 2,
+    "name": "Tuna"
+  },
+  {
+    "id": 11,
+    "guid": "275cfd62-24fc-4c38-bad4-c45a85ba4e04",
+    "categoryId": 3,
+    "name": "Chair"
+  },
+  {
+    "id": 12,
+    "guid": "c3a5b1bc-5792-46bf-8744-082cfb50efd9",
+    "categoryId": 3,
+    "name": "Pants"
+  },
+  {
+    "id": 13,
+    "guid": "3c0c1b67-5c76-42f6-b766-fe21239330d9",
+    "categoryId": 3,
+    "name": "Computer"
+  },
+  {
+    "id": 14,
+    "guid": "18c0e687-eb7e-4357-88a8-da67b2b14ae2",
+    "categoryId": 3,
+    "name": "Tuna"
+  },
+  {
+    "id": 15,
+    "guid": "8cb039d6-76b9-4865-8a25-ba323571d5ba",
+    "categoryId": 3,
+    "name": "Chicken"
+  },
+  {
+    "id": 16,
+    "guid": "90a43107-0e54-4697-97df-b6326fb220b6",
+    "categoryId": 4,
+    "name": "Soap"
+  },
+  {
+    "id": 17,
+    "guid": "5b3502c3-97e3-4c2d-a929-373cfac3771d",
+    "categoryId": 4,
+    "name": "Gloves"
+  },
+  {
+    "id": 18,
+    "guid": "40000dcd-442f-4296-b28d-dc0a43a340e6",
+    "categoryId": 4,
+    "name": "Pizza"
+  },
+  {
+    "id": 19,
+    "guid": "b79ae852-1a41-4439-9b0c-b57fa15e333a",
+    "categoryId": 4,
+    "name": "Ball"
+  },
+  {
+    "id": 20,
+    "guid": "c483a314-3192-43a9-85e0-119201ce685f",
+    "categoryId": 4,
+    "name": "Chips"
+  },
+  {
+    "id": 21,
+    "guid": "39a20369-0392-4474-900c-0dc9f2c4534b",
+    "categoryId": 5,
+    "name": "Bike"
+  },
+  {
+    "id": 22,
+    "guid": "e6d015da-3b55-4700-a9b5-3a1607756ee0",
+    "categoryId": 5,
+    "name": "Mouse"
+  },
+  {
+    "id": 23,
+    "guid": "667dc6c5-0e97-43b5-869b-1caaeebc8ffc",
+    "categoryId": 6,
+    "name": "Mouse"
+  },
+  {
+    "id": 24,
+    "guid": "26d6c470-a561-46eb-94cf-885c0e374625",
+    "categoryId": 6,
+    "name": "Towels"
+  },
+  {
+    "id": 25,
+    "guid": "60650b14-af12-49cb-aca3-8391bcb86e94",
+    "categoryId": 6,
+    "name": "Fish"
+  },
+  {
+    "id": 26,
+    "guid": "b188b0dc-d075-4993-be68-35e9fc1f00cf",
+    "categoryId": 6,
+    "name": "Bacon"
+  },
+  {
+    "id": 27,
+    "guid": "82a8dafd-f036-4b57-a335-2bfb6dc8a07f",
+    "categoryId": 7,
+    "name": "Shirt"
+  },
+  {
+    "id": 28,
+    "guid": "4e9ff18c-095b-48d2-8ea5-e84deb6d5ac0",
+    "categoryId": 7,
+    "name": "Pizza"
+  },
+  {
+    "id": 29,
+    "guid": "711adbe3-e83d-4d63-b145-9090ec9ff594",
+    "categoryId": 7,
+    "name": "Tuna"
+  },
+  {
+    "id": 30,
+    "guid": "a28f2487-0690-44ef-ab1c-e206e4f1c039",
+    "categoryId": 7,
+    "name": "Chair"
+  },
+  {
+    "id": 31,
+    "guid": "a1003011-4b8c-49d5-a76d-b42395ce2db9",
+    "categoryId": 8,
+    "name": "Car"
+  },
+  {
+    "id": 32,
+    "guid": "b1ed8df7-4215-4202-a7bc-e84575e8ba0e",
+    "categoryId": 8,
+    "name": "Hat"
+  },
+  {
+    "id": 33,
+    "guid": "d51a49ed-30af-4397-b374-a6b67f119b30",
+    "categoryId": 8,
+    "name": "Soap"
+  },
+  {
+    "id": 34,
+    "guid": "f01ab69e-8831-4c98-a515-db8049414ce4",
+    "categoryId": 9,
+    "name": "Shoes"
+  },
+  {
+    "id": 35,
+    "guid": "80ca9c93-6a02-485f-a21c-0f7e3e1da70d",
+    "categoryId": 9,
+    "name": "Chicken"
+  },
+  {
+    "id": 36,
+    "guid": "0087ffb3-4c87-4a52-9723-94521ab60245",
+    "categoryId": 9,
+    "name": "Cheese"
+  },
+  {
+    "id": 37,
+    "guid": "4ffc99fe-4d0b-464c-bae8-a8f2f6f35172",
+    "categoryId": 10,
+    "name": "Car"
+  },
+  {
+    "id": 38,
+    "guid": "6d111c8b-16b2-4d63-9c11-c977abddd351",
+    "categoryId": 10,
+    "name": "Pants"
+  },
+  {
+    "id": 39,
+    "guid": "87b65438-0570-43a4-9b79-573d43e52018",
+    "categoryId": 10,
+    "name": "Chips"
+  },
+  {
+    "id": 40,
+    "guid": "53dc456c-00bf-4e4b-af77-e9206d4e2714",
+    "categoryId": 11,
+    "name": "Bacon"
+  },
+  {
+    "id": 41,
+    "guid": "f9aef141-d691-4dda-a7d8-5451cec16fac",
+    "categoryId": 11,
+    "name": "Ball"
+  },
+  {
+    "id": 42,
+    "guid": "b24d634a-63e5-42ad-b0c4-67c4d54d9083",
+    "categoryId": 12,
+    "name": "Fish"
+  },
+  {
+    "id": 43,
+    "guid": "92529594-2981-4285-947f-28ae837fd692",
+    "categoryId": 12,
+    "name": "Sausages"
+  },
+  {
+    "id": 44,
+    "guid": "b2c0a907-fc63-4f66-89f2-c74cf02e8520",
+    "categoryId": 12,
+    "name": "Fish"
+  },
+  {
+    "id": 45,
+    "guid": "51061731-1fb1-4aa6-8eb8-dc93fdfa812c",
+    "categoryId": 12,
+    "name": "Soap"
+  },
+  {
+    "id": 46,
+    "guid": "2a3d8c2c-b2d8-44d2-9e57-4085d3b50320",
+    "categoryId": 12,
+    "name": "Ball"
+  },
+  {
+    "id": 47,
+    "guid": "13bc3007-7ff0-4944-a82f-eac069d808f2",
+    "categoryId": 13,
+    "name": "Shoes"
+  },
+  {
+    "id": 48,
+    "guid": "08e6c36f-2b4a-4d02-ada1-d1b34cb1e751",
+    "categoryId": 13,
+    "name": "Chicken"
+  },
+  {
+    "id": 49,
+    "guid": "6196b243-58fd-4779-a372-7d136c89d145",
+    "categoryId": 13,
+    "name": "Shirt"
+  },
+  {
+    "id": 50,
+    "guid": "636718e6-5d6d-491e-bfb7-00a5416a63f6",
+    "categoryId": 13,
+    "name": "Computer"
+  },
+  {
+    "id": 51,
+    "guid": "d05ba379-b1bd-4cdb-bede-8974f05fb728",
+    "categoryId": 14,
+    "name": "Shirt"
+  },
+  {
+    "id": 52,
+    "guid": "c7a55b20-02e4-43c7-9e89-26bc87a7a8ee",
+    "categoryId": 14,
+    "name": "Shoes"
+  },
+  {
+    "id": 53,
+    "guid": "4bf6b281-f2fa-4aa6-aa00-53d28efe2175",
+    "categoryId": 14,
+    "name": "Chicken"
+  },
+  {
+    "id": 54,
+    "guid": "a66ffed2-4289-47ef-84fb-37a6bcfff523",
+    "categoryId": 15,
+    "name": "Pizza"
+  },
+  {
+    "id": 55,
+    "guid": "97d2c909-32ed-49a8-a800-6deae7bd4004",
+    "categoryId": 15,
+    "name": "Sausages"
+  },
+  {
+    "id": 56,
+    "guid": "f9a9ee43-8f38-42ff-8001-878f1a3a325b",
+    "categoryId": 15,
+    "name": "Pizza"
+  },
+  {
+    "id": 57,
+    "guid": "8991a2a1-721c-41e4-9c44-e89f17bcb2cb",
+    "categoryId": 15,
+    "name": "Shoes"
+  },
+  {
+    "id": 58,
+    "guid": "576443f4-2a4e-4d13-89b3-4a3f18c3ae9c",
+    "categoryId": 15,
+    "name": "Chicken"
+  },
+  {
+    "id": 59,
+    "guid": "94ff1b72-f683-4049-9eb7-ed02e3aac5d2",
+    "categoryId": 16,
+    "name": "Ball"
+  },
+  {
+    "id": 60,
+    "guid": "aa38fdde-002d-48db-ab54-be52552bda58",
+    "categoryId": 16,
+    "name": "Gloves"
+  },
+  {
+    "id": 61,
+    "guid": "14311926-7f46-4c1a-bede-46e729feaa23",
+    "categoryId": 17,
+    "name": "Chips"
+  },
+  {
+    "id": 62,
+    "guid": "aa1a7504-1a22-4315-a239-2461898b4c91",
+    "categoryId": 17,
+    "name": "Tuna"
+  },
+  {
+    "id": 63,
+    "guid": "1e192557-8c17-4313-b11b-7d344f0f17d1",
+    "categoryId": 17,
+    "name": "Salad"
+  },
+  {
+    "id": 64,
+    "guid": "39f7682f-dccb-4686-9c20-2d23fc96373a",
+    "categoryId": 17,
+    "name": "Keyboard"
+  },
+  {
+    "id": 65,
+    "guid": "8cd31fc6-9f8f-4ede-b18c-2f3938c2cc40",
+    "categoryId": 17,
+    "name": "Chicken"
+  },
+  {
+    "id": 66,
+    "guid": "f32da1cd-118b-4cfa-a931-ea7d3c1843da",
+    "categoryId": 18,
+    "name": "Bike"
+  },
+  {
+    "id": 67,
+    "guid": "cd70122a-df2b-4f42-90da-bd91073ec867",
+    "categoryId": 18,
+    "name": "Pizza"
+  },
+  {
+    "id": 68,
+    "guid": "f44e0b70-10a6-45c2-987c-8311cefd44ae",
+    "categoryId": 19,
+    "name": "Fish"
+  },
+  {
+    "id": 69,
+    "guid": "2907deff-0160-4efa-bd38-bfad227d1fb7",
+    "categoryId": 19,
+    "name": "Sausages"
+  },
+  {
+    "id": 70,
+    "guid": "5aef96d0-f680-4a57-8028-7b52f0eeef07",
+    "categoryId": 19,
+    "name": "Ball"
+  },
+  {
+    "id": 71,
+    "guid": "2de73f7b-f7c5-4c3a-8a60-409ede6931c0",
+    "categoryId": 20,
+    "name": "Shirt"
+  },
+  {
+    "id": 72,
+    "guid": "e695b90b-bb37-484e-a92c-804dcceef438",
+    "categoryId": 20,
+    "name": "Pizza"
+  },
+  {
+    "id": 73,
+    "guid": "77802cc2-0782-419b-9330-392ec38d92d4",
+    "categoryId": 20,
+    "name": "Chips"
+  },
+  {
+    "id": 74,
+    "guid": "6e1502c5-e918-4fdb-9f49-5578779cecbe",
+    "categoryId": 20,
+    "name": "Table"
+  }
+]

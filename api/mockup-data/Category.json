@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "guid": "3ff05ed2-736d-40ea-9d23-a3da75ceb030",
+    "name": "Automotive"
+  },
+  {
+    "id": 2,
+    "guid": "c0a37e09-0472-4973-927c-f9ea161aa958",
+    "name": "Beauty"
+  },
+  {
+    "id": 3,
+    "guid": "97ce0e26-9bb9-4382-8e5b-8f9a1bfbd207",
+    "name": "Games"
+  },
+  {
+    "id": 4,
+    "guid": "c4dfadac-8f8c-46fb-8acb-ae55e20a9530",
+    "name": "Baby"
+  },
+  {
+    "id": 5,
+    "guid": "ec07f37c-12ad-4518-a7f0-0424324e0efc",
+    "name": "Jewelery"
+  },
+  {
+    "id": 6,
+    "guid": "f87ae106-6cc3-4217-b437-cbac54e8465a",
+    "name": "Grocery"
+  },
+  {
+    "id": 7,
+    "guid": "0d67acce-859a-4049-b9e1-f120a6983bfa",
+    "name": "Movies"
+  },
+  {
+    "id": 8,
+    "guid": "8db59475-2e75-420f-84ed-41f2cde6959c",
+    "name": "Sports"
+  },
+  {
+    "id": 9,
+    "guid": "0007dff6-ba89-4d73-b2c4-de8bd1a06a72",
+    "name": "Sports"
+  },
+  {
+    "id": 10,
+    "guid": "1992d2aa-783e-4c7a-9ebe-494c8c58704c",
+    "name": "Home"
+  },
+  {
+    "id": 11,
+    "guid": "2ab2cefd-aa68-44de-b423-5b19154015df",
+    "name": "Kids"
+  },
+  {
+    "id": 12,
+    "guid": "5cf89b43-b2a9-4419-a612-51609b5afcf2",
+    "name": "Outdoors"
+  },
+  {
+    "id": 13,
+    "guid": "e513d240-a21c-4b6f-aab2-103ab937affe",
+    "name": "Industrial"
+  },
+  {
+    "id": 14,
+    "guid": "f27603e7-6662-48eb-b842-ec2c86433cac",
+    "name": "Clothing"
+  },
+  {
+    "id": 15,
+    "guid": "b9886bd4-8af1-4c50-a95b-df656aae0c8f",
+    "name": "Sports"
+  },
+  {
+    "id": 16,
+    "guid": "7159b0cd-4492-4f67-a4ac-a79a7f0a744e",
+    "name": "Beauty"
+  },
+  {
+    "id": 17,
+    "guid": "5fb9cea4-b722-4e40-9763-899a77eaf5c7",
+    "name": "Industrial"
+  },
+  {
+    "id": 18,
+    "guid": "130fe582-3a3c-4903-9928-1c139cb084ae",
+    "name": "Automotive"
+  },
+  {
+    "id": 19,
+    "guid": "91936e0e-5cb4-4d2b-b24f-917efd97a89e",
+    "name": "Outdoors"
+  },
+  {
+    "id": 20,
+    "guid": "a8d78e14-6212-49fb-a6e8-b9e669757a24",
+    "name": "Kids"
+  }
+]
